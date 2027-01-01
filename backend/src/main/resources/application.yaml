@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: tempo-backend
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false

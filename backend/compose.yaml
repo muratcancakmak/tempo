@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: 'postgres:18'
+    environment:
+      - 'POSTGRES_DB=tempo'
+      - 'POSTGRES_USER=tempo'
+      - 'POSTGRES_PASSWORD=secret'
+    ports:
+      - '5432'
+    volumes:
+      - 'tempo-data:/var/lib/postgresql'
+
+volumes:
+  tempo-data:
