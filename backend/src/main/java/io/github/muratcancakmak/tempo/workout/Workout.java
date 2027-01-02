@@ -1,5 +1,7 @@
 package io.github.muratcancakmak.tempo.workout;
 
+import org.hibernate.annotations.Generated;
+import org.hibernate.generator.EventType;
 import jakarta.persistence.*;
 import java.time.Instant;
 
@@ -29,6 +31,7 @@ public class Workout {
 
     private String notes;
 
+    @Generated(event = EventType.INSERT)
     @Column(name = "created_at", nullable = false, insertable = false, updatable = false)
     private Instant createdAt;
 
